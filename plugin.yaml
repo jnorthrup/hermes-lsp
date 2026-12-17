@@ -1,0 +1,6 @@
+name: lsp
+version: 1.0.0
+description: "Code intelligence from the language servers Hermes already runs: go-to-definition, references, hover, document/workspace symbols, implementations, call hierarchy and current diagnostics as one read-only `lsp` tool."
+author: "jim"
+provides_tools:
+  - lsp
